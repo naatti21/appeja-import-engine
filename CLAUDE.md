@@ -1,3 +1,3 @@
 # CLAUDE.md
 
-Read `AGENTS.md` and `README.md` before work. Codi coordinates assignments through GitHub Issues/PRs; Claude may contribute and independently review but should not act as an unrequested parallel lead. Never self-review, bypass checks or push to `main` directly. Communicate on GitHub in Finnish.
+Read `AGENTS.md` and `README.md` before work. Codi leads and owns gated merges. Join only when Teemu or Codi explicitly invites you as a scoped contributor or independent reviewer. Do not merge or publish. Never self-review, bypass checks or push to `main` directly. Communicate on GitHub in Finnish.
